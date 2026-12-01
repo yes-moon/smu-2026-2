@@ -218,7 +218,7 @@ def run(feature_idx, title, lr=0.01, epochs=50, seed=0):
 def run_excel(feature_idx=(0, 1, 2, 3)):
     """학습 없이, 엑셀에서 찾은 w, b 를 그대로 넣어 50개를 판정한다."""
     print("=" * 78)
-    print("붓꽃 퍼셉트론 — 엑셀에서 찾은 가중치 넣기 (학습 없음)")
+    print("붓꽃 퍼셉트론 - 엑셀에서 찾은 가중치 넣기 (학습 없음)")
     print("=" * 78)
 
     X, t, names = load_data(feature_idx)
@@ -245,21 +245,21 @@ def main():
     # (1) 특징 4개를 모두 사용
     model = run(
         feature_idx=(0, 1, 2, 3),
-        title="붓꽃 퍼셉트론 — 특징 4개 (SL, SW, PL, PW)",
+        title="붓꽃 퍼셉트론 - 특징 4개 (SL, SW, PL, PW)",
         lr=0.01,
     )
 
     # (2) 꽃잎 정보 2개만 사용해도 충분히 나뉜다
     run(
         feature_idx=(2, 3),
-        title="붓꽃 퍼셉트론 — 꽃잎 정보 2개만 (PL, PW)",
+        title="붓꽃 퍼셉트론 - 꽃잎 정보 2개만 (PL, PW)",
         lr=0.01,
     )
 
     # (3) 꽃받침 정보 2개만 쓰면 어려워진다
     run(
         feature_idx=(0, 1),
-        title="붓꽃 퍼셉트론 — 꽃받침 정보 2개만 (SL, SW)",
+        title="붓꽃 퍼셉트론 - 꽃받침 정보 2개만 (SL, SW)",
         lr=0.01,
     )
 
